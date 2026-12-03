@@ -12,5 +12,5 @@ location: "\u5BAE\u5D0E\u5E02, \u6771\u4EAC, JP"
 meta:
 - poicommunity.nobody.jp
 - www.poicommunity.com
-- www.poilab.com
+- www.poi-lab.com
 ...
