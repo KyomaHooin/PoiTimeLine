@@ -2,6 +2,6 @@
 nickname: Tree
 name: Katrina Jane Stewart
 video:
-- Te Pooka
-group: Te Pooka
+- te POOKa
+group: te POOKa
 ...

@@ -4,9 +4,9 @@ name: Steve Cousins
 picture: steve.jpg
 video:
 - Steve
-- Te Pooka
+- te POOKa
 - Spinach Sessions
-group: Te Pooka
+group: te POOKa
 meta:
 - stevecousins.net
 ...

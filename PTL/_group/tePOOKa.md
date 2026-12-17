@@ -1,5 +1,5 @@
 ---
-name: Te Pooka
+name: te POOKa
 artist:
 - Bluecat
 - Tree

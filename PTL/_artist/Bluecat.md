@@ -14,13 +14,13 @@ video:
 - Steve
 - Spherculist
 - Play
-- Te Pooka
+- te POOKa
 - Falmouth
 - "\xDCber Event"
 - Poi in the Park
 - Spinach Sessions
 location: everywhere
-group: Te Pooka
+group: te POOKa
 meta:
 - robthorburn.co.uk
 - www.tepooka.org
