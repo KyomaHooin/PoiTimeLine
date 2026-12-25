@@ -5,5 +5,5 @@ hop: '6777'
 icon: 6777.gif
 video:
 - mcp
-location: Edinburgh, UK
+location: Edinburgh, Scotland
 ...

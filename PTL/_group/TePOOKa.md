@@ -4,7 +4,7 @@ artist:
 - Bluecat
 - Tree
 - Steve
-location: Edinbugh, Scotland
+location: Edinburgh, Scotland
 country: UK
 meta:
 - www.tepooka.org
